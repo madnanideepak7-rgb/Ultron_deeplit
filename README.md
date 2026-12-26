@@ -17,7 +17,7 @@
 ## Important implementation status
 This is a **starter application project**, not yet the complete autonomous assistant described in the larger blueprint. The current build does not yet implement cloud model requests, persistent encrypted API-key storage, accessibility automation, notification reading, background wake-word listening, a durable action log, or a production backend. Those features require separate implementation, device testing, privacy disclosures, and permission flows. The app does not claim to perform them yet.
 
-The contact email is intentionally a placeholder (`ADD_VERIFIED_CONTACT_EMAIL`). Replace it with an email address you own before release. Do not publish the placeholder.
+The contact email is intentionally a placeholder (`madnanideepak7@gmail.com`). Replace it with an email address you own before release. Do not publish the placeholder.
 
 ## Build
 1. Open this folder in Android Studio (Hedgehog or newer recommended).
